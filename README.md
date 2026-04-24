@@ -4,7 +4,6 @@ A minimal local dashboard to manage and run all your AI agents in one place.
 
 Built with Streamlit. No database, no cloud, no monthly bill.
 
-![Agent Hub screenshot](screenshot.png)
 
 ---
 
